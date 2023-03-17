@@ -137,4 +137,3 @@
 }
 ```
 > We have to update the data in 2 models, append the flag in **flags** of User model and append the User in **Users** of flag model.
-
