@@ -1,4 +1,5 @@
-# Data Model
+# Data Model 
+Ticket link https://github.com/Real-Dev-Squad/feature-flag-service/issues/96
 ## Approach 1
 
 ### Feature Flag
